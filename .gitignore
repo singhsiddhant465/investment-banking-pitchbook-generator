@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets — NEVER commit real API keys
+.streamlit/secrets.toml
+.env
+
+# Generated output (PDFs + chart PNGs)
+output/
+
+# Editor/agent config
+.claude/
